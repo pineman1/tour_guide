@@ -1,0 +1,237 @@
+.wishlist-container {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 12px 14px;
+  background-color: var(--color-bg-card);
+  overflow-y: auto;
+}
+
+.wishlist-header {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+.wishlist-header .header-icon {
+  color: var(--color-accent-coral);
+}
+
+.wishlist-header h3 {
+  font-size: 14px;
+  font-weight: 700;
+  color: var(--color-primary-900);
+}
+
+.items-count-tag {
+  margin-left: auto;
+  font-size: 10px;
+  font-weight: 700;
+  background-color: #FCE7F3;
+  color: #BE185D;
+  padding: 2px 6px;
+  border-radius: 10px;
+}
+
+.wishlist-desc {
+  font-size: 10.5px;
+  color: var(--color-text-sub);
+  margin-bottom: 8px;
+}
+
+.wishlist-input-form {
+  margin-bottom: 10px;
+}
+
+.input-row {
+  display: flex;
+  gap: 4px;
+}
+
+.input-row input {
+  flex: 1;
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-sub);
+  padding: 6px 10px;
+  border-radius: 8px;
+  font-size: 11.5px;
+  outline: none;
+}
+
+.input-row input:focus {
+  border-color: var(--color-primary-500);
+  background: #FFFFFF;
+}
+
+.type-select {
+  border: 1px solid var(--color-border);
+  background: var(--color-bg-sub);
+  border-radius: 8px;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 4px;
+  outline: none;
+}
+
+.add-btn {
+  background: var(--color-primary-500);
+  color: #FFFFFF;
+  border: none;
+  width: 28px;
+  height: 28px;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.wishlist-items-list {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.wishlist-card {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 10px;
+  background: var(--color-bg-main);
+  border: 1px solid var(--color-border);
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all var(--transition-fast);
+}
+
+.wishlist-card:hover {
+  border-color: var(--color-primary-500);
+}
+
+.wishlist-card.completed {
+  opacity: 0.65;
+}
+
+.wishlist-card.editing-mode {
+  border-color: var(--color-primary-500);
+  background: #FFFFFF;
+}
+
+.checkbox-circle {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  border: 1.5px solid var(--color-text-sub);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.checkbox-circle.checked {
+  background-color: var(--color-accent-teal);
+  border-color: var(--color-accent-teal);
+  color: #FFFFFF;
+}
+
+.card-info {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  overflow: hidden;
+}
+
+.card-text {
+  font-size: 11.5px;
+  font-weight: 600;
+  color: var(--color-primary-900);
+  line-height: 1.3;
+  word-break: break-word;
+}
+
+.wishlist-card.completed .card-text {
+  text-decoration: line-through;
+}
+
+.card-type-badge {
+  align-self: flex-start;
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 9px;
+  font-weight: 700;
+  padding: 1px 5px;
+  border-radius: 4px;
+}
+
+.card-type-badge.buy {
+  background-color: #E0E7FF;
+  color: #4338CA;
+}
+
+.card-type-badge.do {
+  background-color: #FCE7F3;
+  color: #BE185D;
+}
+
+.card-action-buttons {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  margin-left: auto;
+  opacity: 0.7;
+}
+
+.wishlist-card:hover .card-action-buttons {
+  opacity: 1;
+}
+
+.icon-action-btn {
+  background: transparent;
+  border: none;
+  padding: 4px;
+  border-radius: 4px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--color-text-sub);
+}
+
+.icon-action-btn.edit:hover {
+  background: var(--color-primary-100);
+  color: var(--color-primary-600);
+}
+
+.icon-action-btn.delete:hover {
+  background: #FEE2E2;
+  color: #DC2626;
+}
+
+.inline-edit-box {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+.inline-edit-box input {
+  flex: 1;
+  border: 1px solid var(--color-primary-500);
+  padding: 4px 8px;
+  border-radius: 6px;
+  font-size: 11.5px;
+  outline: none;
+}
+
+.icon-action-btn.save {
+  background: var(--color-accent-teal);
+  color: #FFFFFF;
+}
+
+.icon-action-btn.cancel {
+  background: var(--color-border);
+  color: var(--color-text-main);
+}

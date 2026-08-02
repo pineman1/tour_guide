@@ -1,0 +1,47 @@
+.resizable-handle-bar {
+  width: 100%;
+  height: 28px;
+  background-color: var(--color-bg-card);
+  border-top-left-radius: 20px;
+  border-top-right-radius: 20px;
+  border-bottom: 1px solid var(--color-border);
+  box-shadow: var(--shadow-sheet);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  cursor: ns-resize;
+  touch-action: none;
+  z-index: 30;
+  user-select: none;
+  transition: background-color var(--transition-fast);
+}
+
+.resizable-handle-bar:hover,
+.resizable-handle-bar.dragging {
+  background-color: var(--color-primary-50);
+}
+
+.handle-pill {
+  width: 42px;
+  height: 5px;
+  background-color: var(--color-border);
+  border-radius: 999px;
+  transition: background-color var(--transition-fast), width var(--transition-fast);
+}
+
+.resizable-handle-bar:hover .handle-pill,
+.resizable-handle-bar.dragging .handle-pill {
+  background-color: var(--color-primary-500);
+  width: 52px;
+}
+
+.handle-label {
+  font-size: 9.5px;
+  color: var(--color-text-sub);
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  margin-top: 2px;
+  font-weight: 500;
+}
